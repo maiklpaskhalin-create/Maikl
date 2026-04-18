@@ -1,0 +1,11 @@
+echo "# Maikl" >> README.md 
+git init 
+git add README.md 
+git commit -m "перший коміт" 
+git branch -M main 
+git remote add origin https://github.com/maiklpaskhalin-create/Maikl.git
+ git push -u origin main
+…або завантажити існуючий репозиторій з командного рядка
+git віддалене додавання origin https://github.com/maiklpaskhalin-create/Maikl.git
+ git branch -M main 
+git push -u origin main
